@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Яромир — инженер ИИ и локальных моделей</title>
+<meta name="description" content="Приватный ИИ под ключ: локальные LLM, RAG-ассистенты, автоматизация на базе ваших данных. Без облаков и подписок.">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span class="logo-prompt">~/</span>yaromir<span class="logo-caret">_</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#stack">Стек</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a href="#contact" class="btn btn-small header-cta">Обсудить проект</a>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="hero-tag reveal">// инженер ИИ и локальных моделей</p>
+      <h1 class="reveal">Ваш ИИ&nbsp;работает <span class="accent">дома</span>,<br>а не в чужом облаке</h1>
+      <p class="hero-sub reveal">Настраиваю приватные нейросети под ключ: локальные LLM, ассистенты по вашим документам (RAG), генерация изображений, автоматизация бизнес-процессов. Данные не покидают вашу инфраструктуру — ни подписок, ни лимитов, ни третьих глаз.</p>
+      <div class="hero-actions reveal">
+        <a href="#cases" class="btn btn-primary">Смотреть кейсы</a>
+        <a href="#contact" class="btn btn-ghost">Написать в Telegram</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-count="40">0</span><span class="stat-plus">+</span><p>внедрённых<br>проектов</p></div>
+        <div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-plus"> лет</span><p>с нейросетями<br>и ML</p></div>
+        <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-plus">%</span><p>данные<br>у клиента</p></div>
+      </div>
+    </div>
+
+    <div class="hero-terminal reveal" aria-hidden="true">
+      <div class="term">
+        <div class="term-bar"><i class="r"></i><i class="y"></i><i class="g"></i><span>yaromir@lab: ~</span></div>
+        <div class="term-body">
+          <p><span class="t-prompt">$</span> llama-server -m qwen2.5-32b-q4.gguf --ctx 32k</p>
+          <p class="t-ok">✓ модель загружена: 32B, 19.4 ток/с, VRAM 19 ГБ</p>
+          <p><span class="t-prompt">$</span> rag index ./документы --watch</p>
+          <p class="t-ok">✓ проиндексировано: 12 480 документов, 1.2 мс/запрос</p>
+          <p><span class="t-prompt">$</span> ask "сформируй отчёт по продажам за квартал"</p>
+          <p class="t-cursor">отчёт формируется<span class="caret">▊</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</section>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <h2>Обо мне</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="lead">Я строю ИИ-системы, которые не зависят от чужих API и подписок.</p>
+        <p>Шесть лет работаю с машинным обучением и продакшн-инженерией: от обучения моделей до их запуска на «железе» заказчика. Специализируюсь на локальных больших языковых моделях — тех, что помещаются на один сервер или рабочую станцию и при этом отвечают на вопросы по вашим данным, пишут тексты, классифицируют обращения и генерируют изображения.</p>
+        <p>Работаю с бизнесом, для которого важна приватность: юридические фирмы, клиники, производство, финтех. Если ваши документы не должны уходить в OpenAI — я знаю, как получить тот же результат без этого.</p>
+      </div>
+      <ul class="about-facts reveal">
+        <li><span class="fact-k">Локальные LLM</span><span class="fact-v">llama.cpp, vLLM, Ollama, квантизация GGUF/EXL2</span></li>
+        <li><span class="fact-k">RAG и поиск</span><span class="fact-v">Qdrant, pgvector, гибридный поиск, реранкинг</span></li>
+        <li><span class="fact-k">Инфраструктура</span><span class="fact-v">Linux, Docker, GPU-серверы, мониторинг</span></li>
+        <li><span class="fact-k">Интерфейсы</span><span class="fact-v">Python, TypeScript, React, Telegram-боты</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ STACK ══════════════ -->
+<section class="section section-dark" id="stack">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <h2>Стек</h2>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-card reveal"><h3>Модели</h3><ul><li>Qwen / Llama / Mistral / DeepSeek</li><li>Дообучение и LoRA-адаптация</li><li>Квантизация под ваше железо</li><li>Vision- и speech-модели</li></ul></div>
+      <div class="stack-card reveal"><h3>Серверы</h3><ul><li>vLLM, llama.cpp, Ollama</li><li>Пул GPU, балансировка, очереди</li><li>OpenAI-совместимый API</li><li>Метрики и алерты</li></ul></div>
+      <div class="stack-card reveal"><h3>Данные и RAG</h3><ul><li>Qdrant, Weaviate, pgvector</li><li>Пайплайны загрузки и чанкинга</li><li>Гибридный поиск + реранкинг</li><li>Оценка качества ответов</li></ul></div>
+      <div class="stack-card reveal"><h3>Приложения</h3><ul><li>Python, FastAPI, TypeScript</li><li>React, Next.js</li><li>Telegram-боты и виджеты</li><li>Интеграции с CRM и 1С</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CASES ══════════════ -->
+<section class="section" id="cases">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">03</span>
+      <h2>Кейсы</h2>
+    </div>
+    <div class="cases-grid">
+      <article class="case reveal">
+        <div class="case-top"><span class="case-tag">RAG · юрфирма</span><span class="case-year">2025</span></div>
+        <h3>Ассистент по 18 000 договоров</h3>
+        <p>Юристы искали нужные пункты часовыми выборками. Собрал локальный RAG-контур на Qwen2.5-32B: загрузка сканов, разметка, гибридный поиск по базам и судебной практике. Ответ — с цитатой и ссылкой на страницу документа.</p>
+        <div class="case-result"><span>− 92%</span> времени на поиск по документам</div>
+      </article>
+      <article class="case reveal">
+        <div class="case-top"><span class="case-tag">LLM-сервер · производство</span><span class="case-year">2025</span></div>
+        <h3>Приватный ChatGPT на своём сервере</h3>
+        <p>Завод запретил облачные ИИ. Развернул vLLM с двумя GPU, очередь запросов и веб-интерфейс для 120 сотрудников. Модель обновляется автоматически, все диалоги остаются внутри сети предприятия.</p>
+        <div class="case-result"><span>0 ₽/мес</span> за облачные API</div>
+      </article>
+      <article class="case reveal">
+        <div class="case-top"><span class="case-tag">Компьютерное зрение</span><span class="case-year">2024</span></div>
+        <h3>Контроль брака на линии</h3>
+        <p>Досмотровая камера + дообученная детекционная модель на промышленном ПК без облака. Брак подсвечивается на конвейере за 80 мс, история — в локальной базе с отчётами по сменам.</p>
+        <div class="case-result"><span>×4</span> скорость досмотра</div>
+      </article>
+      <article class="case reveal">
+        <div class="case-top"><span class="case-tag">Автоматизация · клиника</span><span class="case-year">2024</span></div>
+        <h3>Тriage обращений в Telegram</h3>
+        <p>Бот принимает записи и жалобы, классифицирует срочность локальной моделью и передаёт администратору только нестандартные случаи. Переписка не покидает сервер клиники.</p>
+        <div class="case-result"><span>70%</span> обращений закрываются без администратора</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SERVICES ══════════════ -->
+<section class="section section-dark" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">04</span>
+      <h2>Услуги</h2>
+    </div>
+    <div class="services-list">
+      <div class="service reveal">
+        <div class="service-n">S1</div>
+        <div class="service-body"><h3>Локальный ИИ-сервер под ключ</h3><p>Подбор железа, установка, настройка моделей и API, обучение вашей команды. Сервер, который заменяет подписки.</p></div>
+        <div class="service-price">от 120 000 ₽</div>
+      </div>
+      <div class="service reveal">
+        <div class="service-n">S2</div>
+        <div class="service-body"><h3>Ассистент по вашим документам (RAG)</h3><p>Поиск и вопросы-ответы по базам знаний: договоры, регламенты, каталоги. Интерфейс в вебе или Telegram, ответы со ссылками на источники.</p></div>
+        <div class="service-price">от 90 000 ₽</div>
+      </div>
+      <div class="service reveal">
+        <div class="service-n">S3</div>
+        <div class="service-body"><h3>Автоматизация процессов с ИИ</h3><p>Классификация обращений, разбор писем, генерация отчётов и карточек товаров — встраивание ИИ в ваши бизнес-процессы.</p></div>
+        <div class="service-price">от 60 000 ₽</div>
+      </div>
+      <div class="service reveal">
+        <div class="service-n">S4</div>
+        <div class="service-body"><h3>Аудит и консультация</h3><p>Оценка задачи, подбор модели и железа, дорожная карта на 2–3 предложения. Два часа созвона + письменное резюме.</p></div>
+        <div class="service-price">15 000 ₽</div>
+      </div>
+    </div>
+    <p class="services-note reveal">Точная стоимость — после короткого созвона: она зависит от объёма данных и требований к приватности.</p>
+  </div>
+</section>
+
+<!-- ══════════════ PROCESS ══════════════ -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">05</span>
+      <h2>Как я работаю</h2>
+    </div>
+    <div class="process-grid">
+      <div class="step reveal"><div class="step-n">01</div><h3>Бриф</h3><p>30–60 минут разговора о задаче, данных и ограничениях. На выходе — понимание, подходит ли ИИ и какой.</p></div>
+      <div class="step reveal"><div class="step-n">02</div><h3>Прототип</h3><p>За 5–7 дней показываю работающий черновой вариант на ваших данных. Дальше решаете, продолжать ли.</p></div>
+      <div class="step reveal"><div class="step-n">03</div><h3>Продакшн</h3><p>Довожу до надёжности: метрики качества ответов, отказоустойчивость, документация, обучение команды.</p></div>
+      <div class="step reveal"><div class="step-n">04</div><h3>Поддержка</h3><p>Опционально: сопровождение, обновление моделей, развитие системы по мере роста задач.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section class="section section-dark contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="section-num">06</span>
+        <h2>Обсудим вашу задачу</h2>
+        <p class="contact-sub">Расскажите, какие данные и процессы хотите доверить ИИ. Отвечаю в течение рабочего дня, консультация по скайпу — бесплатно.</p>
+        <ul class="contact-links">
+          <li><a href="https://t.me/yaromir_ai"><span class="cl-k">telegram</span><span class="cl-v">@yaromir_ai →</span></a></li>
+          <li><a href="mailto:hi@yaromir.ai"><span class="cl-k">e-mail</span><span class="cl-v">hi@yaromir.ai →</span></a></li>
+          <li><a href="tel:+79990000000"><span class="cl-k">телефон</span><span class="cl-v">+7 999 000-00-00 →</span></a></li>
+        </ul>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <label><span>Как вас зовут</span><input type="text" name="name" required placeholder="Иван"></label>
+        <label><span>Telegram или e-mail</span><input type="text" name="contact" required placeholder="@username"></label>
+        <label><span>Задача</span><textarea name="task" rows="4" required placeholder="Например: ассистент по внутренней базе знаний, 4000 документов…"></textarea></label>
+        <button type="submit" class="btn btn-primary">Отправить</button>
+        
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© 2026 Яромир · приватный ИИ под ключ</span>
+    <a href="#top">наверх ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
